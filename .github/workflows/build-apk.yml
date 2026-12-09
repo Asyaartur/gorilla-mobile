@@ -8,6 +8,8 @@ on:
 jobs:
   build-apk:
     runs-on: ubuntu-latest
+    env:
+  GODOT_VERSION: "4.3"
     container:
       image: barichello/godot-ci:4.3
     steps:
